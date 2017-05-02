@@ -6,6 +6,10 @@ Chào các bạn mình là Sơn. Và mình sẽ hướng dẫn các ba�
 
 comment trong it thật đơn giản đúng không chỉ cần một dấu chấm phẩy và phía sau đó là được, mình xin giới thiệu thêm ở các ngôn ngữ khác VD, C#, java, C++ thì nó đơn giản tương tự 
 
-VD: `//đây là comment trong c#, C++, Java`
+VD: `//đây là comment trong c#, C++, Java` nó cũng chả khác là mấy
+
+
+
+
 
 
