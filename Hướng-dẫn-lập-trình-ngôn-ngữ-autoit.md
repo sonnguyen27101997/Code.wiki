@@ -9,7 +9,9 @@ comment trong it thật đơn giản đúng không chỉ cần một dấu 
 VD: `//đây là comment trong c#, C++, Java` nó cũng chả khác là mấy
 
 
+##Tiếp theo chúng ta sẽ tìm hiểu về datatype (kiểu dữ liệu)
 
+trong autoit chỉ tồn tại một kiểu dữ liệu mà gọi là **Variant**. một biến variant có thể chưa số thực, số nguyên, ký tự chuỗi, bạn có thẻ sử dụng tùy vào mục đích, tình hình của mình.
 
 
 
